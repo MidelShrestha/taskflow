@@ -1,0 +1,58 @@
+
+/* Header */
+
+.dashboard-topbar {
+  min-height: 78px;
+  padding: 18px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar-title h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #172033;
+}
+
+.topbar-title p {
+  margin-top: 3px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+
+
+
+/* Responsive Header */
+
+@media (max-width: 768px) {
+  .dashboard-topbar {
+    min-height: 70px;
+    padding: 15px 20px;
+  }
+
+  .topbar-title h2 {
+    font-size: 18px;
+  }
+
+  .topbar-title p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-topbar {
+    padding: 12px 15px;
+  }
+
+  .topbar-title h2 {
+    font-size: 16px;
+  }
+
+  .topbar-title p {
+    font-size: 11px;
+  }
+}

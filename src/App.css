@@ -1,0 +1,41 @@
+
+/* Project Selector */
+
+.project-selector {
+  margin: 25px 0;
+}
+
+.project-list {
+  display: flex;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.project-item {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.project-item:hover {
+  border-color: #3b82f6;
+  transform: translateY(-2px);
+}
+
+.project-item.active {
+  border: 2px solid #3b82f6;
+  background: #eff6ff;
+}
+
+.project-item h3 {
+  margin: 0 0 10px;
+}
+
+.project-item p {
+  color: #64748b;
+  margin: 0;
+}
